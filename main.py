@@ -3,7 +3,7 @@ import asyncio
 from aiogram import Bot, Dispatcher
 from aiogram.filters import CommandStart
 from aiogram.types import Message
-
+print('hello')
 
 TOKEN = "8951349701:AAFn3fYkzXEjprhViCEWFyYbpAjqaG_Lzos"
 
